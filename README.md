@@ -1,2 +1,9 @@
-# ParsScribe-Updates
-ParsScribe — Windows installers and automatic updates
+# ParsScribe برای ویندوز
+
+[دانلود آخرین نصب‌کنندهٔ ویندوز ۶۴ بیتی](https://github.com/Soheil-Aghayani/ParsScribe-Updates/releases/latest/download/ParsScribe-Setup.exe) · [نسخه‌های منتشرشده](https://github.com/Soheil-Aghayani/ParsScribe-Updates/releases)
+
+برای نصب یا ارتقا، برنامه را ببندید و فایل **ParsScribe-Setup.exe** را اجرا کنید. در نسخه‌های پیش از ۲.۴.۲۸، یک بار نصب دستی لازم است.
+
+از نسخهٔ ۲.۴.۲۸، برنامهٔ نصب‌شده هنگام باز شدن نسخهٔ جدید را بررسی می‌کند. دانلود در پس‌زمینه انجام می‌شود و نصب‌کننده فقط با تأیید شما باز می‌شود. برای بررسی دستی، از پایین نوار کناری گزینهٔ «بررسی به‌روزرسانی» را بزنید.
+
+این مخزن فقط برای توزیع نصب‌کننده‌هاست. فایل‌های خودکار Source code گیت‌هاب شامل کد برنامه نیستند.
